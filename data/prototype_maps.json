@@ -1,0 +1,504 @@
+[
+  {
+    "id": "001_012_001",
+    "book": 1,
+    "chapter": 12,
+    "verse": 1,
+    "bounds": {
+      "lon_min": 27.5,
+      "lon_max": 50.5,
+      "lat_min": 27.0,
+      "lat_max": 39.5
+    },
+    "title_en": "ABRAHAM’S JOURNEY OF FAITH",
+    "subtitle_en": "GENESIS 12–22 · FERTILE CRESCENT & CANAAN",
+    "title_tc": "亞伯拉罕的信心旅程",
+    "subtitle_tc": "創世記 12–22 章 · 肥沃月彎與迦南地",
+    "quote_ref_en": "GENESIS 12:1 (ABT)",
+    "quote_en": "The LORD said to Abram, “Go from your land, your relatives, and your father’s house to the land that I will show you.”",
+    "quote_ref_tc": "創世記 12:1（ABT-TC）",
+    "quote_tc": "上主對亞伯蘭說：「你要離開你的本地、你的親族，和你父親的家，往我所要指示你的那地去。」",
+    "sidebar_title_en": "KEY COVENANT STOPS (GEN 12–22)",
+    "sidebar_title_tc": "重要立約站點（創 12–22 章）",
+    "water_labels": [
+      {"lon": 31.2, "lat": 34.0, "en": "MEDITERRANEAN SEA", "tc": "地中海"},
+      {"lon": 33.8, "lat": 27.8, "en": "RED SEA", "tc": "紅海"},
+      {"lon": 48.9, "lat": 28.9, "en": "PERSIAN GULF", "tc": "波斯灣"}
+    ],
+    "region_labels": [
+      {"lon": 42.3, "lat": 35.1, "en": "MESOPOTAMIA", "tc": "美索不達米亞"},
+      {"lon": 38.4, "lat": 34.4, "en": "SYRIAN DESERT", "tc": "敘利亞曠野"},
+      {"lon": 30.2, "lat": 28.4, "en": "EGYPT", "tc": "埃及"},
+      {"lon": 33.2, "lat": 38.5, "en": "ANATOLIA", "tc": "安納托利亞"},
+      {"lon": 43.2, "lat": 33.2, "en": "Euphrates R.", "tc": "幼發拉底河", "italic": true},
+      {"lon": 44.8, "lat": 34.8, "en": "Tigris R.", "tc": "底格里斯河", "italic": true}
+    ],
+    "stops": [
+      {
+        "num": 1,
+        "bl_id": "BL1189",
+        "name_en": "Ur of the Chaldeans",
+        "name_tc": "迦勒底的吾珥",
+        "note_en": "Origin & departure with Terah (Gen 11:31)",
+        "note_tc": "起行之地，隨他拉遷出（創 11:31）",
+        "label_dx": 14,
+        "label_dy": 6,
+        "anchor": "start"
+      },
+      {
+        "num": 2,
+        "bl_id": "BL527",
+        "name_en": "Haran",
+        "name_tc": "哈蘭",
+        "note_en": "Call of God; steps out in faith at age 75 (Gen 12:1–4)",
+        "note_tc": "蒙召起行，七十五歲憑信出發（創 12:1–4）",
+        "label_dx": 0,
+        "label_dy": -18,
+        "anchor": "middle"
+      },
+      {
+        "num": 3,
+        "bl_id": "BL1069",
+        "name_en": "Shechem",
+        "name_tc": "示劍",
+        "note_en": "First altar in Canaan; land promised (Gen 12:6–7)",
+        "note_tc": "在迦南首築祭壇；神應許賜地（創 12:6–7）",
+        "label_dx": -62,
+        "label_dy": -24,
+        "anchor": "end",
+        "leader": true
+      },
+      {
+        "num": 4,
+        "bl_id": "BL202",
+        "name_en": "Bethel",
+        "name_tc": "伯特利",
+        "note_en": "Altar built; calling on the LORD’s name (Gen 12:8)",
+        "note_tc": "築壇求告上主的名（創 12:8）",
+        "label_dx": -72,
+        "label_dy": -4,
+        "anchor": "end",
+        "leader": true
+      },
+      {
+        "num": 5,
+        "bl_id": "BL362",
+        "name_en": "Egypt",
+        "name_tc": "埃及",
+        "note_en": "Famine sojourn & deliverance (Gen 12:10–20)",
+        "note_tc": "因饑荒暫居，蒙神保守脫險（創 12:10–20）",
+        "label_dx": -16,
+        "label_dy": 6,
+        "anchor": "end"
+      },
+      {
+        "num": 6,
+        "bl_id": "BL551",
+        "name_en": "Hebron (Mamre)",
+        "name_tc": "希伯崙（幔利）",
+        "note_en": "Covenant & promise of Isaac (Gen 13:18; 18)",
+        "note_tc": "神立約並應許賜下以撒（創 13:18；18 章）",
+        "label_dx": 66,
+        "label_dy": 14,
+        "anchor": "start",
+        "leader": true
+      },
+      {
+        "num": 7,
+        "bl_id": "BL170",
+        "name_en": "Beersheba",
+        "name_tc": "別是巴",
+        "note_en": "Oath at the well; calls on El Olam (Gen 21:31–33)",
+        "note_tc": "盟誓之井；求告永生神的名（創 21:31–33）",
+        "label_dx": 58,
+        "label_dy": 34,
+        "anchor": "start",
+        "leader": true
+      },
+      {
+        "num": 8,
+        "bl_id": "BL821",
+        "name_en": "Mount Moriah",
+        "name_tc": "摩利亞山",
+        "note_en": "Faith tested; the LORD provides (Gen 22:1–14)",
+        "note_tc": "信心受試煉；耶和華以勒預備（創 22:1–14）",
+        "label_dx": 68,
+        "label_dy": -12,
+        "anchor": "start",
+        "leader": true
+      }
+    ],
+    "routes": [
+      {
+        "style": "primary",
+        "points": [
+          {"bl_id": "BL1189"},
+          {"lon": 44.4, "lat": 32.5},
+          {"lon": 41.0, "lat": 34.8},
+          {"bl_id": "BL527"},
+          {"lon": 36.8, "lat": 35.8},
+          {"lon": 36.2, "lat": 33.5},
+          {"bl_id": "BL1069"},
+          {"bl_id": "BL202"},
+          {"lon": 34.4, "lat": 31.3},
+          {"lon": 32.7, "lat": 31.0},
+          {"bl_id": "BL362"}
+        ]
+      },
+      {
+        "style": "return",
+        "points": [
+          {"bl_id": "BL362"},
+          {"lon": 33.2, "lat": 30.8},
+          {"bl_id": "BL170"},
+          {"bl_id": "BL551"},
+          {"bl_id": "BL821"}
+        ]
+      }
+    ],
+    "legend": [
+      {"style": "primary", "en": "Call & Migration (Ur → Canaan → Egypt)", "tc": "蒙召遷徙路線（吾珥 → 迦南 → 埃及）"},
+      {"style": "return", "en": "Return to Canaan & Moriah (Gen 13–22)", "tc": "返回迦南與摩利亞山（創 13–22 章）"}
+    ]
+  },
+  {
+    "id": "002_012_037",
+    "book": 2,
+    "chapter": 12,
+    "verse": 37,
+    "bounds": {
+      "lon_min": 29.5,
+      "lon_max": 36.8,
+      "lat_min": 27.2,
+      "lat_max": 32.2
+    },
+    "title_en": "THE EXODUS: EGYPT TO MOUNT SINAI",
+    "subtitle_en": "EXODUS 12–19 · DELIVERANCE & COVENANT ROUTE",
+    "title_tc": "出埃及路線：從埃及到西奈山",
+    "subtitle_tc": "出埃及記 12–19 章 · 救贖與立約之路",
+    "quote_ref_en": "EXODUS 12:37 (ABT)",
+    "quote_en": "The people of Israel set out from Rameses to Succoth—about six hundred thousand men on foot, besides the little ones.",
+    "quote_ref_tc": "出埃及記 12:37（ABT-TC）",
+    "quote_tc": "以色列人從蘭塞起行，往疏割去；男丁步行約有六十萬，婦女和孩童另計。",
+    "sidebar_title_en": "EXODUS ITINERARY (EXOD 12–19)",
+    "sidebar_title_tc": "出埃及站點（出 12–19 章）",
+    "water_labels": [
+      {"lon": 32.5, "lat": 31.7, "en": "MEDITERRANEAN SEA", "tc": "地中海"},
+      {"lon": 33.0, "lat": 28.4, "en": "GULF OF SUEZ", "tc": "蘇伊士灣"},
+      {"lon": 34.72, "lat": 28.05, "en": "GULF OF AQABA", "tc": "阿卡巴灣"}
+    ],
+    "region_labels": [
+      {"lon": 31.1, "lat": 29.3, "en": "EGYPT", "tc": "埃及"},
+      {"lon": 31.1, "lat": 30.8, "en": "Nile Delta", "tc": "尼羅河三角洲", "italic": true},
+      {"lon": 33.8, "lat": 30.1, "en": "SINAI PENINSULA", "tc": "西奈半島"},
+      {"lon": 35.2, "lat": 31.3, "en": "CANAAN", "tc": "迦南"},
+      {"lon": 35.8, "lat": 28.7, "en": "MIDIAN", "tc": "米甸"}
+    ],
+    "stops": [
+      {
+        "num": 1,
+        "bl_id": "BL980",
+        "name_en": "Rameses (Goshen)",
+        "name_tc": "蘭塞（歌珊）",
+        "note_en": "Passover night departure from Egypt (Exod 12:37)",
+        "note_tc": "逾越節之夜起行出埃及（出 12:37）",
+        "label_dx": -16,
+        "label_dy": -14,
+        "anchor": "end"
+      },
+      {
+        "num": 2,
+        "bl_id": "BL1114",
+        "name_en": "Succoth",
+        "name_tc": "疏割",
+        "note_en": "First encampment; unleavened bread baked (Exod 12:39)",
+        "note_tc": "首站安營；烤無酵餅（出 12:39）",
+        "label_dx": 16,
+        "label_dy": -12,
+        "anchor": "start"
+      },
+      {
+        "num": 3,
+        "bl_id": "BL417",
+        "name_en": "Etham",
+        "name_tc": "以倘",
+        "note_en": "Edge of the wilderness; pillar of cloud & fire (Exod 13:20–21)",
+        "note_tc": "曠野邊界；雲柱火柱引領（出 13:20–21）",
+        "label_dx": 16,
+        "label_dy": 4,
+        "anchor": "start"
+      },
+      {
+        "num": 4,
+        "bl_id": "BL948",
+        "name_en": "Pi-hahiroth (Red Sea)",
+        "name_tc": "比‧哈希錄（紅海）",
+        "note_en": "Waters parted; Pharaoh’s chariots defeated (Exod 14:2–31)",
+        "note_tc": "紅海分開；法老軍兵覆沒（出 14:2–31）",
+        "label_dx": -18,
+        "label_dy": 6,
+        "anchor": "end"
+      },
+      {
+        "num": 5,
+        "bl_id": "BL765",
+        "name_en": "Marah",
+        "name_tc": "瑪拉",
+        "note_en": "Bitter waters made sweet; the LORD who heals (Exod 15:23–26)",
+        "note_tc": "苦水變甜；耶和華拉法醫治（出 15:23–26）",
+        "label_dx": 42,
+        "label_dy": -14,
+        "anchor": "start",
+        "leader": true
+      },
+      {
+        "num": 6,
+        "bl_id": "BL369",
+        "name_en": "Elim",
+        "name_tc": "以琳",
+        "note_en": "12 springs of water & 70 palm trees (Exod 15:27)",
+        "note_tc": "十二股水泉、七十棵棕樹（出 15:27）",
+        "label_dx": 42,
+        "label_dy": 14,
+        "anchor": "start",
+        "leader": true
+      },
+      {
+        "num": 7,
+        "bl_id": "BL1097",
+        "name_en": "Wilderness of Sin",
+        "name_tc": "汛的曠野",
+        "note_en": "Manna from heaven & quail provided (Exod 16:1–35)",
+        "note_tc": "天降嗎哪與鵪鶉供應（出 16:1–35）",
+        "label_dx": -18,
+        "label_dy": 8,
+        "anchor": "end"
+      },
+      {
+        "num": 8,
+        "bl_id": "BL996",
+        "name_en": "Rephidim",
+        "name_tc": "利非訂",
+        "note_en": "Water from the rock; victory over Amalek (Exod 17:1–16)",
+        "note_tc": "磐石出水；擊敗亞瑪力人（出 17:1–16）",
+        "label_dx": 18,
+        "label_dy": -12,
+        "anchor": "start"
+      },
+      {
+        "num": 9,
+        "bl_id": "BL1098",
+        "name_en": "Mount Sinai (Horeb)",
+        "name_tc": "西奈山（何烈山）",
+        "note_en": "Sinai Covenant, Ten Commandments & Tabernacle (Exod 19–40)",
+        "note_tc": "西奈立約、頒布十誡與會幕（出 19–40 章）",
+        "label_dx": 18,
+        "label_dy": 12,
+        "anchor": "start"
+      }
+    ],
+    "routes": [
+      {
+        "style": "primary",
+        "points": [
+          {"bl_id": "BL980"},
+          {"bl_id": "BL1114"},
+          {"bl_id": "BL417"},
+          {"bl_id": "BL948"},
+          {"lon": 32.72, "lat": 29.75},
+          {"bl_id": "BL765"},
+          {"bl_id": "BL369"},
+          {"bl_id": "BL1097"},
+          {"bl_id": "BL996"},
+          {"bl_id": "BL1098"}
+        ]
+      }
+    ],
+    "legend": [
+      {"style": "primary", "en": "Traditional Southern Exodus Route (Exod 12–19)", "tc": "傳統南線出埃及路線（出 12–19 章）"}
+    ]
+  },
+  {
+    "id": "044_013_001",
+    "book": 44,
+    "chapter": 13,
+    "verse": 1,
+    "bounds": {
+      "lon_min": 28.8,
+      "lon_max": 37.8,
+      "lat_min": 33.4,
+      "lat_max": 39.4
+    },
+    "title_en": "PAUL’S FIRST MISSIONARY JOURNEY",
+    "subtitle_en": "ACTS 13–14 · CYPRUS & SOUTH GALATIA (c. AD 46–48)",
+    "title_tc": "保羅第一次宣教旅程",
+    "subtitle_tc": "使徒行傳 13–14 章 · 塞浦路斯與南加拉太（約主後 46–48 年）",
+    "quote_ref_en": "ACTS 13:2 (ABT)",
+    "quote_en": "While they were ministering to the Lord and fasting, the Holy Spirit said, “Set apart Barnabas and Saul for me, for the work to which I have called them.”",
+    "quote_ref_tc": "使徒行傳 13:2（ABT-TC）",
+    "quote_tc": "他們事奉主並且禁食的時候，聖靈說：「請為我分別出巴拿巴和掃羅，去做我呼召他們的工作。」",
+    "sidebar_title_en": "MISSION STATIONS (ACTS 13–14)",
+    "sidebar_title_tc": "宣教站點（徒 13–14 章）",
+    "water_labels": [
+      {"lon": 32.3, "lat": 34.0, "en": "MEDITERRANEAN SEA", "tc": "地中海"},
+      {"lon": 30.8, "lat": 35.8, "en": "PAMPHYLIAN SEA", "tc": "旁非利亞海"}
+    ],
+    "region_labels": [
+      {"lon": 32.9, "lat": 38.7, "en": "GALATIA", "tc": "加拉太"},
+      {"lon": 30.0, "lat": 37.7, "en": "PISIDIA", "tc": "彼西底"},
+      {"lon": 34.2, "lat": 37.2, "en": "CILICIA", "tc": "基利家"},
+      {"lon": 36.8, "lat": 35.2, "en": "SYRIA", "tc": "敘利亞"},
+      {"lon": 33.2, "lat": 35.1, "en": "CYPRUS", "tc": "塞浦路斯", "italic": true}
+    ],
+    "stops": [
+      {
+        "num": 1,
+        "bl_id": "BL68",
+        "name_en": "Antioch of Syria",
+        "name_tc": "敘利亞安提阿",
+        "note_en": "Commissioned by the Holy Spirit & church (Acts 13:1–3)",
+        "note_tc": "蒙聖靈與教會按手差遣（徒 13:1–3）",
+        "label_dx": 16,
+        "label_dy": -12,
+        "anchor": "start"
+      },
+      {
+        "num": 2,
+        "bl_id": "BL1045",
+        "name_en": "Seleucia",
+        "name_tc": "西流基",
+        "note_en": "Port of departure; sailed for Cyprus (Acts 13:4)",
+        "note_tc": "啟航港口；開船往塞浦路斯（徒 13:4）",
+        "label_dx": 16,
+        "label_dy": 18,
+        "anchor": "start"
+      },
+      {
+        "num": 3,
+        "bl_id": "BL1016",
+        "name_en": "Salamis",
+        "name_tc": "撒拉米",
+        "note_en": "Proclaimed God’s word in synagogues (Acts 13:5)",
+        "note_tc": "在猶太會堂宣講神之道（徒 13:5）",
+        "label_dx": 16,
+        "label_dy": 6,
+        "anchor": "start"
+      },
+      {
+        "num": 4,
+        "bl_id": "BL919",
+        "name_en": "Paphos",
+        "name_tc": "帕弗",
+        "note_en": "Elymas blinded; Sergius Paulus believes (Acts 13:6–12)",
+        "note_tc": "以呂馬失明；士求‧保羅信主（徒 13:6–12）",
+        "label_dx": -16,
+        "label_dy": 12,
+        "anchor": "end"
+      },
+      {
+        "num": 5,
+        "bl_id": "BL936",
+        "name_en": "Perga",
+        "name_tc": "別加",
+        "note_en": "John Mark returns to Jerusalem (Acts 13:13)",
+        "note_tc": "約翰‧馬可離開返回耶路撒冷（徒 13:13）",
+        "label_dx": 16,
+        "label_dy": -12,
+        "anchor": "start"
+      },
+      {
+        "num": 6,
+        "bl_id": "BL69",
+        "name_en": "Pisidian Antioch",
+        "name_tc": "彼西底的安提阿",
+        "note_en": "Major synagogue sermon; turning to Gentiles (Acts 13:14–52)",
+        "note_tc": "會堂長篇講道；轉向外邦人（徒 13:14–52）",
+        "label_dx": -16,
+        "label_dy": -12,
+        "anchor": "end"
+      },
+      {
+        "num": 7,
+        "bl_id": "BL590",
+        "name_en": "Iconium",
+        "name_tc": "以哥念",
+        "note_en": "Signs & wonders; many Jews & Greeks believe (Acts 14:1–6)",
+        "note_tc": "神蹟奇事；許多猶太與希臘人信主（徒 14:1–6）",
+        "label_dx": 16,
+        "label_dy": -10,
+        "anchor": "start"
+      },
+      {
+        "num": 8,
+        "bl_id": "BL742",
+        "name_en": "Lystra",
+        "name_tc": "路司得",
+        "note_en": "Crippled man healed; Paul stoned & rises (Acts 14:8–20)",
+        "note_tc": "醫治瘸腿者；保羅被石頭打後復起（徒 14:8–20）",
+        "label_dx": -16,
+        "label_dy": 8,
+        "anchor": "end"
+      },
+      {
+        "num": 9,
+        "bl_id": "BL330",
+        "name_en": "Derbe",
+        "name_tc": "特庇",
+        "note_en": "Many disciples made; turnaround point (Acts 14:20–21)",
+        "note_tc": "領許多人作門徒；回程折返點（徒 14:20–21）",
+        "label_dx": 16,
+        "label_dy": 6,
+        "anchor": "start"
+      },
+      {
+        "num": 10,
+        "bl_id": "BL120",
+        "name_en": "Attalia",
+        "name_tc": "亞大利",
+        "note_en": "Sailed directly back to Syrian Antioch (Acts 14:25–26)",
+        "note_tc": "乘船直航返回敘利亞安提阿（徒 14:25–26）",
+        "label_dx": -16,
+        "label_dy": 14,
+        "anchor": "end"
+      }
+    ],
+    "routes": [
+      {
+        "style": "primary",
+        "points": [
+          {"bl_id": "BL68"},
+          {"bl_id": "BL1045"},
+          {"lon": 34.8, "lat": 35.6},
+          {"bl_id": "BL1016"},
+          {"lon": 33.1, "lat": 34.85},
+          {"bl_id": "BL919"},
+          {"lon": 31.4, "lat": 35.8},
+          {"bl_id": "BL936"},
+          {"bl_id": "BL69"},
+          {"bl_id": "BL590"},
+          {"bl_id": "BL742"},
+          {"bl_id": "BL330"}
+        ]
+      },
+      {
+        "style": "return",
+        "points": [
+          {"bl_id": "BL330"},
+          {"lon": 32.6, "lat": 37.45},
+          {"lon": 32.3, "lat": 37.78},
+          {"lon": 31.35, "lat": 38.18},
+          {"lon": 30.82, "lat": 37.1},
+          {"bl_id": "BL120"},
+          {"lon": 32.6, "lat": 36.0},
+          {"lon": 34.8, "lat": 36.1},
+          {"bl_id": "BL1045"},
+          {"bl_id": "BL68"}
+        ]
+      }
+    ],
+    "legend": [
+      {"style": "primary", "en": "Outbound Mission (Acts 13:4–14:21)", "tc": "去程宣教路線（徒 13:4–14:21）"},
+      {"style": "return", "en": "Strengthening Churches & Return (Acts 14:21–26)", "tc": "堅固教會與回程（徒 14:21–26）"}
+    ]
+  }
+]
